@@ -1,6 +1,6 @@
 # 🌐 Podskalská HTML & CSS
 
-Tento repozitář obsahuje výukové materiály k výuce tvorby webových stránek pomocí **HTML** a **CSS** pro studenty VOŠ, G, SPŠ a SOŠ Podskalská. Cílem je poskytnout srozumitelný a praktický průvodce od úplných základů až po pokročilejší témata, aby si každý student dokázal sám postavit jednoduchou, hezkou a responzivní webovou stránku.
+Tento repozitář obsahuje výukové materiály k výuce tvorby webových stránek pomocí **HTML** a **CSS** pro studenty SPŠ, SOŠ a G Podskalská. Cílem je poskytnout srozumitelný a praktický průvodce od úplných základů až po pokročilejší témata, aby si každý student dokázal sám postavit jednoduchou, hezkou a responzivní webovou stránku.
 
 Pro více materiálu doporučuji navštívit kurzy od W3Schools: [Odkaz na materiály k HTML](https://www.w3schools.com/html/default.asp) a [Odkaz na materiály k CSS](https://www.w3schools.com/css/default.asp)
 
