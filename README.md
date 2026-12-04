@@ -41,9 +41,3 @@ Velmi kvalitní (i česky přeložená) dokumentace je také na [MDN Web Docs](h
 
 ### 💻 Kód z hodin
 Složka [`kod-z-hodin`](kod-z-hodin/) obsahuje kód, který jsme psali v hodinách, rozdělený podle tříd a data (např. `kod-z-hodin/1A/12-01-2026/`).
-
----
-
-## 📩 Kontakt
-
-Pro zpětnou vazbu nebo nahlášení chyby použij GitHub issues nebo kontaktuj vyučujícího.
