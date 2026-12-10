@@ -46,4 +46,4 @@ Velmi kvalitní dokumentace (anglicky) je na [MDN Web Docs](https://developer.mo
 - [Portfolio](cviceni/portfolio/zadani.md)
 
 ### 💻 Kód z hodin
-Složka [`kod-z-hodin`](kod-z-hodin/) obsahuje kód, který jsme psali v hodinách, rozdělený podle tříd a data (např. `kod-z-hodin/1B/cv_2026_12_04.html`).
+Složka [`kod-z-hodin`](kod-z-hodin/) obsahuje kód, který jsme psali v hodinách, rozdělený podle tříd a data (např. `kod-z-hodin/1B/cv_2026_12_04.html` nebo `kod-z-hodin/1A/12-01-2026/`).
