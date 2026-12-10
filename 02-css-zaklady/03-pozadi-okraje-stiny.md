@@ -69,7 +69,7 @@ h1 {
 |-------------|------------------------------------------------------------------------------|
 | `static`    | výchozí – prvek je tam, kde je v HTML                                        |
 | `relative`  | posun **relativně k původní poloze**, místo po něm zůstane                   |
-| `absolute`  | vyjme se z toku stránky, pozice **vůči nejbližšímu rodiči s `relative`**     |
+| `absolute`  | vyjme se z toku stránky, pozice **vůči nejbližšímu předkovi s `position`** (nejčastěji `relative`) |
 | `fixed`     | pozice vůči **oknu prohlížeče**, nehýbe se při scrollování                   |
 | `sticky`    | chová se normálně, při scrollu se „přilepí“                                  |
 

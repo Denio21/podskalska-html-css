@@ -134,7 +134,7 @@ Klidně je kombinuj – stránka v gridu, menu ve flexboxu. 👍
 
 ## 🎮 Procvič si hrou
 
-- [Grid Garden](https://cssgridgarden.com/#cs) – zalij mrkvičky pomocí CSS Gridu (česky)
+- [Grid Garden](https://cssgridgarden.com/#sk) – zalij mrkvičky pomocí CSS Gridu (česky není, slovensky ano)
 
 ---
 

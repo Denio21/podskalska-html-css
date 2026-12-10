@@ -20,6 +20,7 @@ h5 { color: hsl(9, 100%, 64%); }        /* odstín, sytost, světlost */
 | HEX      | `#ff0000`, `#f00`          | nejčastější, `#RRGGBB`                      |
 | RGB      | `rgb(255, 0, 0)`           | čitelné složky                              |
 | RGBA     | `rgba(0, 0, 0, 0.5)`       | s průhledností                              |
+| HSL      | `hsl(0, 100%, 50%)`        | odstín 0–360°, sytost %, světlost %         |
 
 > 💡 Barvu snadno vybereš přímo ve VS Code (najeď myší na barvu) nebo na [https://coolors.co](https://coolors.co).
 

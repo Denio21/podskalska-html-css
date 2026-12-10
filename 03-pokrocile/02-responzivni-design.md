@@ -38,8 +38,8 @@ img {
 Media query = **CSS, které platí jen za určité podmínky** (např. šířka obrazovky).
 
 ```css
-/* platí jen pro obrazovky užší než 768px */
-@media (max-width: 768px) {
+/* platí jen pro obrazovky do šířky 600px */
+@media (max-width: 600px) {
     .menu {
         flex-direction: column;
     }
@@ -108,7 +108,7 @@ Doporučený postup: nejdřív napiš styly pro **mobil** a pomocí `min-width` 
     list-style: none;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 600px) {
     .hlavicka {
         flex-direction: row;
         justify-content: space-between;

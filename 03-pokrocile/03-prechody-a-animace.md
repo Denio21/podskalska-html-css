@@ -115,6 +115,17 @@ h1 {
 
 Animace mají stránku **zpříjemnit**, ne rozptylovat. Krátké přechody (0.2–0.4 s) působí profesionálně, nekonečně blikající prvky spíš otravují.
 
+Někteří lidé mají v systému zapnuté **omezení pohybu** (animace jim dělají špatně). Jejich nastavení můžeš respektovat:
+
+```css
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+```
+
 ---
 
 ## ℹ️ Shrnutí

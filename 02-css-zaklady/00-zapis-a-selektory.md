@@ -130,8 +130,10 @@ tr:nth-child(even) { /* každý sudý řádek tabulky */
 
 Když na jeden element platí více pravidel, rozhoduje:
 
-1. **Specifita** – konkrétnější selektor vyhrává: `#id` > `.trida` > `znacka`
+1. **Specifita** – konkrétnější selektor vyhrává: inline `style=""` > `#id` > `.trida` > `znacka`
 2. **Pořadí** – při stejné specifitě vyhrává pravidlo napsané **později**
+
+Hodnota s `!important` (`color: red !important;`) přebije všechno. Používej ji jen výjimečně – když ji potřebuješ, většinou je chyba jinde.
 
 ```css
 p        { color: black; }

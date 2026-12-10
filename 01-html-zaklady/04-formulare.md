@@ -58,13 +58,15 @@ Formuláře umožňují uživateli zadávat data – přihlášení, registrace,
 <label for="css">CSS</label>
 
 <p>Ve které jsi třídě?</p>
-<input type="radio" id="1a" name="trida" value="1A">
-<label for="1a">1A</label>
-<input type="radio" id="1b" name="trida" value="1B">
-<label for="1b">1B</label>
+<input type="radio" id="trida-1a" name="trida" value="1A">
+<label for="trida-1a">1A</label>
+<input type="radio" id="trida-1b" name="trida" value="1B">
+<label for="trida-1b">1B</label>
 ```
 
 > 💡 Radio tlačítka se **stejným `name`** tvoří skupinu – vybrat jde jen jedno.
+
+> ⚠️ `id` nezačínej číslicí (`id="1a"`). V HTML to projde, ale v CSS selektor `#1a` nefunguje.
 
 ---
 

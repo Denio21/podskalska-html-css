@@ -67,7 +67,7 @@ portfolio/
 - Karty projektů se při najetí myší zvednou a zvětší stín
 - Hero nadpis se při načtení stránky plynule objeví (`@keyframes`)
 - Odkaz na aktuální stránku v menu bude zvýrazněný (třída `.aktivni`)
-- Zveřejni web zdarma přes **GitHub Pages**
+- Zveřejni web zdarma přes **GitHub Pages** ([návod](../../04-zverejneni/github-pages.md))
 
 ---
 
