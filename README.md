@@ -10,9 +10,6 @@ Velmi kvalitní dokumentace (anglicky) je na [MDN Web Docs](https://developer.mo
 
 ## 📚 Obsah
 
-### 🗓 Plán hodin
-- [Co probrat v jednotlivých hodinách a jaký má být výstup](plan-hodin.md)
-
 ### 🛠 00 – Instalace
 - [Instalace VS Code a rozšíření Live Server](00-instalace/instalace-vscode-a-live-server.md)
 
